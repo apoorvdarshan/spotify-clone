@@ -284,6 +284,21 @@
   cursor: pointer;
 }
 
+.sidebar .visits {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  color: #b3b3b3;
+  font-size: smaller;
+  background-color: #121212;
+}
+
+@media (max-height: 560px) {
+  .sidebar .visits {
+    display: none;
+  }
+}
+
 @media (max-width: 804px) {
   .title-bar .profile .install {
     display: none;
