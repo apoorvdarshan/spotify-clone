@@ -3,8 +3,7 @@
 // (UTC); if the count can't be loaded, nothing is shown.
 (() => {
   const VISITS_URL = "https://visits.apoorvdarshan.com/v1/spotify-clone";
-  // Every apoorvdarshan.github.io project page shares one localStorage,
-  // so the key names this site.
+  // localStorage key for the last day this browser was counted.
   const VISIT_DAY_KEY = "spotify-clone:visit-day";
 
   const visitCount = document.getElementById("visits");
