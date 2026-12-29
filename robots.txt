@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://spotify-clone.apoorvdarshan.com/sitemap.xml
